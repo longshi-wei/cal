@@ -1,4 +1,4 @@
-<!-- PROJECT LOGO -->
+<!-- 專案標誌 -->
 <p align="center">
   <a href="https://github.com/reyerchu/cal">
    <img src="https://user-images.githubusercontent.com/8019099/210054112-5955e812-a76e-4160-9ddd-58f2c72f1cce.png" alt="Logo">
@@ -7,35 +7,35 @@
   <h3 align="center">Cal.com</h3>
 
   <p align="center">
-    The open-source Calendly successor.
+    開源 Calendly 後繼者。
     <br />
-    <em>Custom Fork with Docker Deployment Fixes (v5.9.11)</em>
+    <em>自訂分支含 Docker 部署修復 (v5.9.11)</em>
     <br />
-    <a href="https://cal.com"><strong>Learn more »</strong></a>
+    <a href="https://cal.com"><strong>了解更多 »</strong></a>
     <br />
     <br />
-    <a href="https://github.com/reyerchu/cal/discussions">Discussions</a>
+    <a href="https://github.com/reyerchu/cal/discussions">討論</a>
     ·
-    <a href="https://cal.com">Website</a>
+    <a href="https://cal.com">網站</a>
     ·
-    <a href="https://github.com/reyerchu/cal/issues">Issues</a>
+    <a href="https://github.com/reyerchu/cal/issues">問題</a>
     ·
-    <a href="https://cal.com/roadmap">Roadmap</a>
+    <a href="https://cal.com/roadmap">路線圖</a>
   </p>
 </p>
 
 <p align="center">
    <a href="https://www.producthunt.com/products/cal-com"><img src="https://img.shields.io/badge/Product%20Hunt-%231%20Product%20of%20the%20Month-%23DA552E" alt="Product Hunt"></a>
    <img src="https://api.checklyhq.com/v1/badges/groups/1120718?style=flat&theme=default" alt="Checkly QA">
-   <a href="https://status.cal.com"><img height="20px" src="https://betteruptime.com/status-badges/v1/monitor/a9kf.svg" alt="Uptime"></a>
-   <a href="https://github.com/reyerchu/cal/stargazers"><img src="https://img.shields.io/github/stars/reyerchu/cal" alt="Fork Stars"></a>
-   <img src="https://img.shields.io/badge/version-v5.9.11--custom-blue" alt="Custom Version">
+   <a href="https://status.cal.com"><img height="20px" src="https://betteruptime.com/status-badges/v1/monitor/a9kf.svg" alt="正常運行時間"></a>
+   <a href="https://github.com/reyerchu/cal/stargazers"><img src="https://img.shields.io/github/stars/reyerchu/cal" alt="分支星星數"></a>
+   <img src="https://img.shields.io/badge/version-v5.9.11--custom-blue" alt="自訂版本">
    <a href="https://news.ycombinator.com/item?id=34507672"><img src="https://img.shields.io/badge/Hacker%20News-%231-%23FF6600" alt="Hacker News"></a>
-   <a href="https://github.com/reyerchu/cal/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-AGPLv3-purple" alt="License"></a>
-   <a href="https://github.com/reyerchu/cal/pulse"><img src="https://img.shields.io/github/commit-activity/m/reyerchu/cal" alt="Commits-per-month"></a>
-   <a href="https://cal.com/pricing"><img src="https://img.shields.io/badge/Pricing-Free-brightgreen" alt="Pricing"></a>
-   <a href="https://jitsu.com?utm_source=github/calcom/cal.com"><img src="https://img.shields.io/badge/Metrics_tracked_by-JITSU-AA00FF?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACKSURBVHgBrZDRCYAwDEQv6gCOoKO4hOCXI9QVnEZwiY5iF5GaVClaBNtioCSUvCR3tMJaxIfZgW4AGUoEPVwgPZoS0Dmgg3NBVDFNbMIsmYCak3J1jDk9iCQvsKJvkzr71N81Gj6vDT/LU2P6RhY63jcafk3YJEbgeZpiFyc/5HJKv8Ef273NSfABGbQfUZhnOSAAAAAASUVORK5CYII=" alt="Jitsu Tracked"></a>
-   <img src="https://api.checklyhq.com/v1/badges/checks/5e048048-1b51-47ba-9209-60607507622e?responseTime=true" alt="Checkly Availability" />
+   <a href="https://github.com/reyerchu/cal/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-AGPLv3-purple" alt="授權"></a>
+   <a href="https://github.com/reyerchu/cal/pulse"><img src="https://img.shields.io/github/commit-activity/m/reyerchu/cal" alt="每月提交"></a>
+   <a href="https://cal.com/pricing"><img src="https://img.shields.io/badge/Pricing-Free-brightgreen" alt="定價"></a>
+   <a href="https://jitsu.com?utm_source=github/calcom/cal.com"><img src="https://img.shields.io/badge/Metrics_tracked_by-JITSU-AA00FF?logo=data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAA4AAAAOCAYAAAAfSC3RAAAACXBIWXMAAAsTAAALEwEAmpwYAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAACKSURBVHgBrZDRCYAwDEQv6gCOoKO4hOCXI9QVnEZwiY5iF5GaVClaBNtioCSUvCR3tMJaxIfZgW4AGUoEPVwgPZoS0Dmgg3NBVDFNbMIsmYCak3J1jDk9iCQvsKJvkzr71N81Gj6vDT/LU2P6RhY63jcafk3YJEbgeZpiFyc/5HJKv8Ef273NSfABGbQfUZhnOSAAAAAASUVORK5CYII=" alt="Jitsu 追蹤"></a>
+   <img src="https://api.checklyhq.com/v1/badges/checks/5e048048-1b51-47ba-9209-60607507622e?responseTime=true" alt="Checkly 可用性" />
    <a href="https://hub.docker.com/r/calcom/cal.com"><img src="https://img.shields.io/docker/pulls/calcom/cal.com"></a>
    <a href="https://twitch.tv/calcomtv"><img src="https://img.shields.io/twitch/status/calcomtv?style=flat"></a>
    <a href="https://github.com/reyerchu/cal/issues?q=is:issue+is:open+label:%22%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8Fhelp+wanted%22"><img src="https://img.shields.io/badge/Help%20Wanted-Contribute-blue"></a>
@@ -44,77 +44,53 @@
    <a href="https://console.algora.io/org/cal/bounties?status=open"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fconsole.algora.io%2Fapi%2Fshields%2Fcal%2Fbounties%3Fstatus%3Dopen" /></a>
 </p>
 
-<!-- ABOUT THE PROJECT -->
+<!-- 關於專案 -->
 
-## About the Project
+## 關於專案
 
 <img width="100%" alt="booking-screen" src="https://github.com/calcom/cal.com/assets/8019099/407e727e-ff19-4ca4-bcae-049dca05cf02">
 
-# Scheduling infrastructure for absolutely everyone
+# 適合所有人的排程基礎設施
 
-The open source Calendly successor. You are in charge
-of your own data, workflow, and appearance.
+開源 Calendly 後繼者。您可以完全控制
+自己的資料、工作流程和外觀。
 
-Calendly and other scheduling tools are awesome. It made our lives massively easier. We're using it for business meetings, seminars, yoga classes, and even calls with our families. However, most tools are very limited in terms of control and customization.
+Calendly 和其他排程工具都很棒。它讓我們的生活變得輕鬆許多。我們用它來處理商業會議、研討會、瑜伽課程，甚至是與家人的通話。然而，大多數工具在控制和客製化方面都非常有限。
 
-That's where Cal.com comes in. Self-hosted or hosted by us. White-label by design. API-driven and ready to be deployed on your own domain. Full control of your events and data.
+這就是 Cal.com 的用武之地。由我們自行託管或由我們託管。設計上就是白標籤。API 驅動並準備部署在您自己的網域上。完全控制您的活動和資料。
 
-## Custom Modifications (v5.9.11)
+## 自訂修改 (v5.9.11)
 
-This fork includes critical Docker deployment fixes and improvements:
+此分支包含關鍵的 Docker 部署修復和改進：
 
-### 🔧 **Docker Startup Fixes**
-- **Fixed volume mount issue**: Removed problematic `calcom_data:/calcom` volume mount that was overriding container files
-- **Fixed startup script**: Changed from `yarn start` to `npx next start` to avoid Yarn plugin compatibility issues
-- **Fixed port mapping**: Corrected port mapping from `3055:3000` to `3055:3055` to match `PORT` environment variable
-- **Fixed healthcheck**: Updated healthcheck to use correct internal port (3000 instead of 3055)
-- **Added error handling**: Prisma migrate and seed failures now continue execution instead of stopping startup
+### 🔧 **Docker 啟動修復**
+- **修復卷掛載問題**：移除有問題的 `calcom_data:/calcom` 卷掛載，該掛載會覆蓋容器檔案
+- **修復啟動腳本**：從 `yarn start` 改為 `npx next start` 以避免 Yarn 外掛相容性問題
+- **修復連接埠映射**：將連接埠映射從 `3055:3000` 修正為 `3055:3055` 以匹配 `PORT` 環境變數
+- **修復健康檢查**：更新健康檢查以使用正確的內部連接埠 (3000 而非 3055)
+- **新增錯誤處理**：Prisma 遷移和種子失敗現在會繼續執行而不會停止啟動
 
-### 🚀 **Deployment Improvements**
-- **Enhanced stability**: Containers now start reliably without manual intervention
-- **Better error recovery**: Startup script handles database connection issues gracefully
-- **Optimized configuration**: Streamlined Docker Compose configuration for production use
+### 🚀 **部署改進**
+- **增強穩定性**：容器現在可以可靠啟動而無需手動介入
+- **更好的錯誤恢復**：啟動腳本優雅處理資料庫連接問題
+- **最佳化配置**：簡化 Docker Compose 配置以供生產環境使用
 
-### 📋 **Technical Details**
-- **Base Version**: v5.9.6
-- **Release**: v5.9.11
-- **Files Modified**:
-  - `docker-compose.yml` - Port mapping and volume configuration
-  - `scripts/start.sh` - Startup script with error handling
-- **Testing**: All services verified running via comprehensive health checks
+### 📋 **技術細節**
+- **基礎版本**：v5.9.6
+- **發行版本**：v5.9.11
+- **修改檔案**：
+  - `docker-compose.yml` - 連接埠映射和卷配置
+  - `scripts/start.sh` - 帶錯誤處理的啟動腳本
+- **測試**：透過全面健康檢查驗證所有服務正在運行
 
-### 🔍 **Verification**
-Run `./ck` to verify all services are operational:
-```bash
-✅ defintek.io is UP
-✅ reyerchu.com is UP
-✅ rwa.nexus is UP
-✅ etfrwa.com is UP
-✅ brc-721.io is UP
-✅ 0050 is UP
-✅ cal is UP
-✅ fund is UP
-✅ hackathon is UP
-✅ n8n is UP
-✅ opencut is UP
-✅ papermark is UP
-✅ sign is UP
-✅ tx is UP
-✅ blockchain-demo is UP
-✅ key-demo is UP
-✅ s2t-public is UP
-# ... all backend services UP
-All services are UP.
-```
-
-## Recognition
+## 認可
 
 #### [Hacker News](https://news.ycombinator.com/from?site=cal.com)
 
 <a href="https://news.ycombinator.com/item?id=34507672">
   <img
     style="width: 250px; height: 54px;" width="250" height="54"
-    alt="Featured on Hacker News"
+    alt="在 Hacker News 上展示"
     src="https://hackernews-badge.vercel.app/api?id=34507672"
   />
 </a>
@@ -122,18 +98,18 @@ All services are UP.
 <a href="https://news.ycombinator.com/item?id=26817795">
   <img
     style="width: 250px; height: 54px;" width="250" height="54"
-    alt="Featured on Hacker News"
+    alt="在 Hacker News 上展示"
     src="https://hackernews-badge.vercel.app/api?id=26817795"
   />
 </a>
 
 #### [Product Hunt](https://producthunt.com/products/cal-com?utm_source=badge-top-post-badge&utm_medium=badge)
 
-<a href="https://producthunt.com/posts/calendso?utm_source=badge-top-post-badge&utm_medium=badge&utm_souce=badge-calendso" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=291910&theme=light&period=monthly" alt="Cal.com - The open source Calendly alternative | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a> <a href="https://producthunt.com/posts/calendso?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-calendso" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=291910&theme=light" alt="Cal.com - The open source Calendly alternative | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a> <a href="https://producthunt.com/stories/how-this-open-source-calendly-alternative-rocketed-to-product-of-the-day" target="_blank"><img src="https://cal.com/maker-grant.svg" alt="Cal.com - The open source Calendly alternative | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a>
+<a href="https://producthunt.com/posts/calendso?utm_source=badge-top-post-badge&utm_medium=badge&utm_souce=badge-calendso" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/top-post-badge.svg?post_id=291910&theme=light&period=monthly" alt="Cal.com - 開源 Calendly 替代方案 | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a> <a href="https://producthunt.com/posts/calendso?utm_source=badge-featured&utm_medium=badge&utm_souce=badge-calendso" target="_blank"><img src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=291910&theme=light" alt="Cal.com - 開源 Calendly 替代方案 | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a> <a href="https://producthunt.com/stories/how-this-open-source-calendly-alternative-rocketed-to-product-of-the-day" target="_blank"><img src="https://cal.com/maker-grant.svg" alt="Cal.com - 開源 Calendly 替代方案 | Product Hunt" style="width: 250px; height: 54px;" width="250" height="54" /></a>
 
-This project is tested with browserstack
+此專案使用 browserstack 進行測試
 
-### Built With
+### 建置工具
 
 - [Next.js](https://nextjs.org/?ref=cal.com)
 - [tRPC](https://trpc.io/?ref=cal.com)
@@ -142,407 +118,406 @@ This project is tested with browserstack
 - [Prisma.io](https://prisma.io/?ref=cal.com)
 - [Daily.co](https://go.cal.com/daily)
 
-## Contact us
+## 聯絡我們
 
-Meet our sales team for any commercial inquiries.
+如有商業詢問，請聯絡我們的銷售團隊。
 
-<a href="https://cal.com/sales"><img src="https://cal.com/book-with-cal-dark.svg" alt="Book us with Cal.com"></a>
+<a href="https://cal.com/sales"><img src="https://cal.com/book-with-cal-dark.svg" alt="使用 Cal.com 預約我們"></a>
 
-## Stay Up-to-Date
+## 保持更新
 
-Cal.com officially launched as v.1.0 on the 15th of September 2021 and we've come a long way so far. Watch **releases** of this repository to be notified of future updates:
+Cal.com 於 2021 年 9 月 15 日正式推出 v.1.0 版本，到目前為止我們已經走了很長一段路。關注此儲存庫的 **releases** 以獲取未來更新的通知：
 
 ![cal-star-github](https://user-images.githubusercontent.com/8019099/154853944-a9e3c999-3da3-4048-b149-b4f73893c6fb.gif)
 
-<!-- GETTING STARTED -->
+<!-- 開始使用 -->
 
-## Getting Started
+## 開始使用
 
-To get a local copy up and running, please follow these simple steps.
+要取得本機副本並運行，請遵循以下簡單步驟。
 
-### Prerequisites
+### 先決條件
 
-Here is what you need to be able to run Cal.com.
+以下是運行 Cal.com 所需的條件。
 
-- Node.js (Version: >=18.x)
-- PostgreSQL (Version: >=13.x)
-- Yarn _(recommended)_
+- Node.js (版本：>=18.x)
+- PostgreSQL (版本：>=13.x)
+- Yarn _(推薦)_
 
-> If you want to enable any of the available integrations, you may want to obtain additional credentials for each one. More details on this can be found below under the [integrations section](#integrations).
+> 如果您想要啟用任何可用的整合，您可能需要為每個整合取得額外的憑證。更多詳細資訊可以在下面的 [整合部分](#integrations) 中找到。
 
-## Development
+## 開發
 
-### Setup
+### 設定
 
-1. Clone the repo into a public GitHub repository (or fork https://github.com/calcom/cal.com/fork). If you plan to distribute the code, keep the source code public to comply with [AGPLv3](https://github.com/calcom/cal.com/blob/main/LICENSE). To clone in a private repository, [acquire a commercial license](https://cal.com/sales)
+1. 將儲存庫複製到公開 GitHub 儲存庫 (或 fork https://github.com/calcom/cal.com/fork)。如果您計劃分發程式碼，請保持原始碼公開以符合 [AGPLv3](https://github.com/calcom/cal.com/blob/main/LICENSE)。要在私有儲存庫中複製，[取得商業授權](https://cal.com/sales)
 
    ```sh
    git clone https://github.com/calcom/cal.com.git
    ```
 
-   > If you are on Windows, run the following command on `gitbash` with admin privileges: <br> > `git clone -c core.symlinks=true https://github.com/calcom/cal.com.git` <br>
-   > See [docs](https://cal.com/docs/how-to-guides/how-to-troubleshoot-symbolic-link-issues-on-windows#enable-symbolic-links) for more details.
+   > 如果您使用 Windows，請在 `gitbash` 中以管理員權限運行以下命令：<br> > `git clone -c core.symlinks=true https://github.com/calcom/cal.com.git` <br>
+   > 有關詳細資訊，請參閱 [文件](https://cal.com/docs/how-to-guides/how-to-troubleshoot-symbolic-link-issues-on-windows#enable-symbolic-links)。
 
-2. Go to the project folder
+2. 進入專案資料夾
 
    ```sh
    cd cal.com
    ```
 
-3. Install packages with yarn
+3. 使用 yarn 安裝套件
 
    ```sh
    yarn
    ```
 
-4. Set up your `.env` file
+4. 設定您的 `.env` 檔案
 
-   - Duplicate `.env.example` to `.env`
-   - Use `openssl rand -base64 32` to generate a key and add it under `NEXTAUTH_SECRET` in the `.env` file.
-   - Use `openssl rand -base64 32` to generate a key and add it under `CALENDSO_ENCRYPTION_KEY` in the `.env` file.
+   - 複製 `.env.example` 到 `.env`
+   - 使用 `openssl rand -base64 32` 產生金鑰，並在 `.env` 檔案中的 `NEXTAUTH_SECRET` 下新增它。
+   - 使用 `openssl rand -base64 32` 產生金鑰，並在 `.env` 檔案中的 `CALENDSO_ENCRYPTION_KEY` 下新增它。
 
-5. Setup Node
-   If your Node version does not meet the project's requirements as instructed by the docs, "nvm" (Node Version Manager) allows using Node at the version required by the project:
+5. 設定 Node
+   如果您的 Node 版本不符合文件指示的專案要求，"nvm" (Node Version Manager) 允許使用專案所需的 Node 版本：
 
    ```sh
    nvm use
    ```
 
-   You first might need to install the specific version and then use it:
+   您可能需要先安裝特定版本然後使用它：
 
    ```sh
    nvm install && nvm use
    ```
 
-   You can install nvm from [here](https://github.com/nvm-sh/nvm).
+   您可以從 [這裡](https://github.com/nvm-sh/nvm) 安裝 nvm。
 
-#### Quick start with `yarn dx`
+#### 使用 `yarn dx` 快速開始
 
-> - **Requires Docker and Docker Compose to be installed**
-> - Will start a local Postgres instance with a few test users - the credentials will be logged in the console
+> - **需要安裝 Docker 和 Docker Compose**
+> - 將啟動本地 Postgres 實例，包含一些測試用戶 - 憑證將記錄在控制台中
 
 ```sh
 yarn dx
 ```
 
-#### Development tip
+#### 開發提示
 
-1. Add `export NODE_OPTIONS=“--max-old-space-size=16384”` to your shell script to increase the memory limit for the node process. Alternatively, you can run this in your terminal before running the app. Replace 16384 with the amount of RAM you want to allocate to the node process.
+1. 在您的 shell 腳本中新增 `export NODE_OPTIONS=“--max-old-space-size=16384”` 以增加 node 程序的記憶體限制。或者，您可以在運行應用程式之前在終端機中運行此命令。用您想要分配給 node 程序的 RAM 數量替換 16384。
 
-2. Add `NEXT_PUBLIC_LOGGER_LEVEL={level}` to your .env file to control the logging verbosity for all tRPC queries and mutations.\
-   Where {level} can be one of the following:
+2. 在您的 .env 檔案中新增 `NEXT_PUBLIC_LOGGER_LEVEL={level}` 以控制所有 tRPC 查詢和變異的記錄詳細程度。\
+   {level} 可以是以下之一：
 
-   `0` for silly \
-   `1` for trace \
-   `2` for debug \
-   `3` for info \
-   `4` for warn \
-   `5` for error \
-   `6` for fatal
+   `0` 為 silly \
+   `1` 為 trace \
+   `2` 為 debug \
+   `3` 為 info \
+   `4` 為 warn \
+   `5` 為 error \
+   `6` 為 fatal
 
-   When you set `NEXT_PUBLIC_LOGGER_LEVEL={level}` in your .env file, it enables logging at that level and higher. Here's how it works:
+   當您在 .env 檔案中設定 `NEXT_PUBLIC_LOGGER_LEVEL={level}` 時，它會啟用該等級及更高級別的記錄。以下是它的工作原理：
 
-   The logger will include all logs that are at the specified level or higher. For example: \
+   記錄器將包含指定等級及更高級別的所有記錄。例如：\
 
-   - If you set `NEXT_PUBLIC_LOGGER_LEVEL=2`, it will log from level 2 (debug) upwards, meaning levels 2 (debug), 3 (info), 4 (warn), 5 (error), and (fatal) will be logged. \
-   - If you set `NEXT_PUBLIC_LOGGER_LEVEL=3`, it will log from level 3 (info) upwards, meaning levels 3 (info), 4 (warn), 5 (error), and 6 (fatal) will be logged, but level 2 (debug) and level 1 (trace) will be ignored. \
+   - 如果您設定 `NEXT_PUBLIC_LOGGER_LEVEL=2`，它將從等級 2 (debug) 向上記錄，意味著等級 2 (debug)、3 (info)、4 (warn)、5 (error) 和 (fatal) 將被記錄。\
+   - 如果您設定 `NEXT_PUBLIC_LOGGER_LEVEL=3`，它將從等級 3 (info) 向上記錄，意味著等級 3 (info)、4 (warn)、5 (error) 和 6 (fatal) 將被記錄，但等級 2 (debug) 和等級 1 (trace) 將被忽略。\
 
 ```sh
 echo 'NEXT_PUBLIC_LOGGER_LEVEL=3' >> .env
 ```
 
-for Logger level to be set at info, for example.
+例如，將記錄器等級設定為 info。
 
-#### Gitpod Setup
+#### Gitpod 設定
 
-1. Click the button below to open this project in Gitpod.
+1. 點擊下面的按鈕在 Gitpod 中開啟此專案。
 
-2. This will open a fully configured workspace in your browser with all the necessary dependencies already installed.
+2. 這將在您的瀏覽器中開啟一個完全配置的工作區，所有必要的依賴項都已安裝。
 
-[![Open in Gitpod](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/calcom/cal.com)
+[![在 Gitpod 中開啟](https://gitpod.io/button/open-in-gitpod.svg)](https://gitpod.io/#https://github.com/calcom/cal.com)
 
-#### Manual setup
+#### 手動設定
 
-1. Configure environment variables in the `.env` file. Replace `<user>`, `<pass>`, `<db-host>`, and `<db-port>` with their applicable values
+1. 在 `.env` 檔案中配置環境變數。用適用值替換 `<user>`、`<pass>`、`<db-host>` 和 `<db-port>`
 
    ```
    DATABASE_URL='postgresql://<user>:<pass>@<db-host>:<db-port>'
    ```
 
    <details>
-   <summary>If you don't know how to configure the DATABASE_URL, then follow the steps here to create a quick local DB</summary>
+   <summary>如果您不知道如何配置 DATABASE_URL，請按照這裡的步驟建立快速本地資料庫</summary>
 
-   1. [Download](https://www.postgresql.org/download/) and install postgres in your local (if you don't have it already).
+   1. [下載](https://www.postgresql.org/download/) 並在本機安裝 postgres (如果您還沒有安裝)。
 
-   2. Create your own local db by executing `createDB <DB name>`
+   2. 執行 `createDB <DB name>` 建立您自己的本地資料庫
 
-   3. Now open your psql shell with the DB you created: `psql -h localhost -U postgres -d <DB name>`
+   3. 現在使用您建立的資料庫開啟您的 psql shell：`psql -h localhost -U postgres -d <DB name>`
 
-   4. Inside the psql shell execute `\conninfo`. And you will get the following info.
+   4. 在 psql shell 中執行 `\conninfo`。您將獲得以下資訊。
       ![image](https://user-images.githubusercontent.com/39329182/236612291-51d87f69-6dc1-4a23-bf4d-1ca1754e0a35.png)
 
-   5. Now extract all the info and add it to your DATABASE_URL. The url would look something like this
-      `postgresql://postgres:postgres@localhost:5432/Your-DB-Name`. The port is configurable and does not have to be 5432.
+   5. 現在提取所有資訊並新增到您的 DATABASE_URL。URL 看起來會像這樣
+      `postgresql://postgres:postgres@localhost:5432/Your-DB-Name`。連接埠是可配置的，不必是 5432。
 
    </details>
 
-   If you don't want to create a local DB. Then you can also consider using services like railway.app, Northflank or render.
+   如果您不想建立本地資料庫。那麼您也可以考慮使用像 railway.app、Northflank 或 render 這樣的服務。
 
-   - [Setup postgres DB with railway.app](https://docs.railway.app/guides/postgresql)
-   - [Setup postgres DB with Northflank](https://northflank.com/guides/deploy-postgres-database-on-northflank)
-   - [Setup postgres DB with render](https://render.com/docs/databases)
+   - [使用 railway.app 設定 postgres DB](https://docs.railway.app/guides/postgresql)
+   - [使用 Northflank 設定 postgres DB](https://northflank.com/guides/deploy-postgres-database-on-northflank)
+   - [使用 render 設定 postgres DB](https://render.com/docs/databases)
 
-1. Copy and paste your `DATABASE_URL` from `.env` to `.env.appStore`.
+1. 從 `.env` 複製並貼上您的 `DATABASE_URL` 到 `.env.appStore`。
 
-1. Set up the database using the Prisma schema (found in `packages/prisma/schema.prisma`)
+1. 使用 Prisma schema 設定資料庫 (位於 `packages/prisma/schema.prisma`)
 
-   In a development environment, run:
+   在開發環境中，運行：
 
    ```sh
    yarn workspace @calcom/prisma db-migrate
    ```
 
-   In a production environment, run:
+   在生產環境中，運行：
 
    ```sh
    yarn workspace @calcom/prisma db-deploy
    ```
 
-1. Run [mailhog](https://github.com/mailhog/MailHog) to view emails sent during development
+1. 運行 [mailhog](https://github.com/mailhog/MailHog) 以在開發期間查看發送的電子郵件
 
-   > **_NOTE:_** Required when `E2E_TEST_MAILHOG_ENABLED` is "1"
+   > **_注意：_** 當 `E2E_TEST_MAILHOG_ENABLED` 為 "1" 時需要
 
    ```sh
    docker pull mailhog/mailhog
    docker run -d -p 8025:8025 -p 1025:1025 mailhog/mailhog
    ```
 
-1. Run (in development mode)
+1. 運行 (在開發模式中)
 
    ```sh
    yarn dev
    ```
 
-#### Setting up your first user
+#### 設定您的第一個用戶
 
-##### Approach 1
+##### 方法 1
 
-1. Open [Prisma Studio](https://prisma.io/studio) to look at or modify the database content:
+1. 開啟 [Prisma Studio](https://prisma.io/studio) 以查看或修改資料庫內容：
 
    ```sh
    yarn db-studio
    ```
 
-1. Click on the `User` model to add a new user record.
-1. Fill out the fields `email`, `username`, `password`, and set `metadata` to empty `{}` (remembering to encrypt your password with [BCrypt](https://bcrypt-generator.com/)) and click `Save 1 Record` to create your first user.
-   > New users are set on a `TRIAL` plan by default. You might want to adjust this behavior to your needs in the `packages/prisma/schema.prisma` file.
-1. Open a browser to [http://localhost:3000](http://localhost:3000) and login with your just created, first user.
+1. 點擊 `User` 模型以新增用戶記錄。
+1. 填寫 `email`、`username`、`password` 欄位，並將 `metadata` 設定為空 `{}` (記得使用 [BCrypt](https://bcrypt-generator.com/) 加密您的密碼)，然後點擊 `Save 1 Record` 建立您的第一個用戶。
+   > 新用戶預設設定為 `TRIAL` 計劃。您可能需要在 `packages/prisma/schema.prisma` 檔案中根據您的需求調整此行為。
+1. 在瀏覽器中開啟 [http://localhost:3000](http://localhost:3000) 並使用您剛建立的第一個用戶登入。
 
-##### Approach 2
+##### 方法 2
 
-Seed the local db by running
+運行以下命令為本地資料庫播種
 
 ```sh
 cd packages/prisma
 yarn db-seed
 ```
 
-The above command will populate the local db with dummy users.
+上述命令將使用虛擬用戶填充本地資料庫。
 
-### E2E-Testing
+### E2E 測試
 
-Be sure to set the environment variable `NEXTAUTH_URL` to the correct value. If you are running locally, as the documentation within `.env.example` mentions, the value should be `http://localhost:3000`.
+確保將環境變數 `NEXTAUTH_URL` 設定為正確的值。如果您在本機運行，如 `.env.example` 中的文件所述，該值應為 `http://localhost:3000`。
 
 ```sh
-# In a terminal just run:
+# 在終端機中直接運行：
 yarn test-e2e
 
-# To open the last HTML report run:
+# 要開啟最後的 HTML 報告，請運行：
 yarn playwright show-report test-results/reports/playwright-html-report
 ```
 
-#### Resolving issues
+#### 解決問題
 
-##### E2E test browsers not installed
+##### E2E 測試瀏覽器未安裝
 
-Run `npx playwright install` to download test browsers and resolve the error below when running `yarn test-e2e`:
+運行 `npx playwright install` 下載測試瀏覽器並解決運行 `yarn test-e2e` 時出現的以下錯誤：
 
 ```
 Executable doesn't exist at /Users/alice/Library/Caches/ms-playwright/chromium-1048/chrome-mac/Chromium.app/Contents/MacOS/Chromium
 ```
 
-### Upgrading from earlier versions
+### 從較早版本升級
 
-1. Pull the current version:
+1. 拉取當前版本：
 
    ```sh
    git pull
    ```
 
-1. Check if dependencies got added/updated/removed
+1. 檢查依賴項是否已新增/更新/移除
 
    ```sh
    yarn
    ```
 
-1. Apply database migrations by running <b>one of</b> the following commands:
+1. 運行以下<b>其中一個</b>命令來應用資料庫遷移：
 
-   In a development environment, run:
+   在開發環境中，運行：
 
    ```sh
    yarn workspace @calcom/prisma db-migrate
    ```
 
-   (This can clear your development database in some cases)
+   (在某些情況下，這可能會清除您的開發資料庫)
 
-   In a production environment, run:
+   在生產環境中，運行：
 
    ```sh
    yarn workspace @calcom/prisma db-deploy
    ```
 
-1. Check for `.env` variables changes
+1. 檢查 `.env` 變數的變更
 
    ```sh
    yarn predev
    ```
 
-1. Start the server. In a development environment, just do:
+1. 啟動伺服器。在開發環境中，只需執行：
 
    ```sh
    yarn dev
    ```
 
-   For a production build, run for example:
+   對於生產版本，例如運行：
 
    ```sh
    yarn build
    yarn start
    ```
 
-1. Enjoy the new version.
-<!-- DEPLOYMENT -->
+1. 享受新版本。
+<!-- 部署 -->
 
-## Deployment
+## 部署
 
 ### Docker
 
-**Official support**: Our team will begin to officially support the Dockerfile and docker-compose resources in this
-repository.
+**官方支援**：我們團隊將開始正式支援此儲存庫中的 Dockerfile 和 docker-compose 資源。
 
-**Important**: Cal.com will **not** be supporting installations that use these Docker resources. While we provide and maintain the Docker configurations, support for Docker-based installations is the responsibility of the user.
+**重要**：Cal.com **不會** 支援使用這些 Docker 資源的安裝。雖然我們提供並維護 Docker 配置，但對 Docker 基礎安裝的支援由用戶負責。
 
-This image can be found on DockerHub at [https://hub.docker.com/r/calcom/cal.com](https://hub.docker.com/r/calcom/cal.com).
+此映像可以在 DockerHub 上找到：[https://hub.docker.com/r/calcom/cal.com](https://hub.docker.com/r/calcom/cal.com)。
 
-**Note for ARM Users**: Use the {version}-arm suffix for pulling images. Example: `docker pull calcom/cal.com:v5.6.19-arm`.
+**ARM 用戶注意**：使用 {version}-arm 後綴來拉取映像。例如：`docker pull calcom/cal.com:v5.6.19-arm`。
 
-#### Requirements
+#### 要求
 
-Make sure you have `docker` & `docker compose` installed on the server / system. Both are installed by most docker utilities, including Docker Desktop and Rancher Desktop.
+確保在伺服器/系統上安裝了 `docker` 和 `docker compose`。大多數 Docker 工具都會安裝這兩者，包括 Docker Desktop 和 Rancher Desktop。
 
-Note: `docker compose` without the hyphen is now the primary method of using docker-compose, per the Docker documentation.
+注意：根據 Docker 文件，`docker compose`（沒有連字號）現在是使用 docker-compose 的主要方法。
 
-#### (Most users) Running Cal.com with Docker Compose
+#### (大多數用戶) 使用 Docker Compose 運行 Cal.com
 
-If you are evaluating Cal.com or running with minimal to no modifications, this option is for you.
+如果您正在評估 Cal.com 或運行幾乎沒有修改的版本，這個選項適合您。
 
-1. Clone calcom/cal.com
+1. 複製 calcom/cal.com
 
    ```bash
    git clone --recursive https://github.com/calcom/cal.com.git
    ```
 
-2. Change into the directory
+2. 進入目錄
 
    ```bash
    cd cal.com
    ```
 
-3. Prepare your configuration: Rename `.env.example` to `.env` and then update `.env`
+3. 準備您的配置：將 `.env.example` 重新命名為 `.env`，然後更新 `.env`
 
    ```bash
    cp .env.example .env
    ```
 
-   Most configurations can be left as-is, but for configuration options see [Important Run-time variables](#important-run-time-variables) below.
+   大多數配置可以保持原樣，但有關配置選項，請參閱下面的 [重要運行時變數](#important-run-time-variables)。
 
-   **Push Notifications (VAPID Keys)**
-   If you see an error like:
+   **推播通知 (VAPID 金鑰)**
+   如果您看到類似以下的錯誤：
 
    ```
    Error: No key set vapidDetails.publicKey
    ```
 
-   This means your environment variables for Web Push are missing.
-   You must generate and set `NEXT_PUBLIC_VAPID_PUBLIC_KEY` and `VAPID_PRIVATE_KEY`.
+   這表示您的 Web Push 環境變數遺失。
+   您必須產生並設定 `NEXT_PUBLIC_VAPID_PUBLIC_KEY` 和 `VAPID_PRIVATE_KEY`。
 
-   Generate them with:
+   使用以下命令產生它們：
 
    ```bash
    npx web-push generate-vapid-keys
    ```
 
-   Then update your `.env` file:
+   然後更新您的 `.env` 檔案：
 
    ```env
    NEXT_PUBLIC_VAPID_PUBLIC_KEY=your_public_key_here
    VAPID_PRIVATE_KEY=your_private_key_here
    ```
 
-   Do **not** commit real keys to `.env.example` — only placeholders.
+   **不要** 將真實金鑰提交到 `.env.example` —— 只能是占位符。
 
-   Update the appropriate values in your .env file, then proceed.
+   更新您 .env 檔案中的適當值，然後繼續。
 
-4. (optional) Pre-Pull the images by running the following command:
+4. (可選) 透過運行以下命令預先拉取映像：
 
    ```bash
    docker compose pull
    ```
 
-   This will use the default image locations as specified by `image:` in the docker-compose.yaml file.
+   這將使用 docker-compose.yaml 檔案中 `image:` 指定的預設映像位置。
 
-   Note: To aid with support, by default Scarf.sh is used as registry proxy for download metrics.
+   注意：為了協助支援，預設使用 Scarf.sh 作為下載指標的註冊表代理。
 
-5. Start Cal.com via docker compose
+5. 透過 docker compose 啟動 Cal.com
 
-   (Most basic users, and for First Run) To run the complete stack, which includes a local Postgres database, Cal.com web app, and Prisma Studio:
+   (大多數基本用戶，以及首次運行) 要運行完整堆疊，包括本地 Postgres 資料庫、Cal.com 網頁應用程式和 Prisma Studio：
 
    ```bash
    docker compose up -d
    ```
 
-   To run Cal.com web app and Prisma Studio against a remote database, ensure that DATABASE_URL is configured for an available database and run:
+   要針對遠端資料庫運行 Cal.com 網頁應用程式和 Prisma Studio，請確保 DATABASE_URL 已配置為可用資料庫並運行：
 
    ```bash
    docker compose up -d calcom studio
    ```
 
-   To run only the Cal.com web app, ensure that DATABASE_URL is configured for an available database and run:
+   要僅運行 Cal.com 網頁應用程式，請確保 DATABASE_URL 已配置為可用資料庫並運行：
 
    ```bash
    docker compose up -d calcom
    ```
 
-   **Note: to run in attached mode for debugging, remove `-d` from your desired run command.**
+   **注意：要以附加模式運行以進行除錯，請從您想要的運行命令中移除 `-d`。**
 
-6. Open a browser to [http://localhost:3000](http://localhost:3000), or your defined NEXT_PUBLIC_WEBAPP_URL. The first time you run Cal.com, a setup wizard will initialize. Define your first user, and you're ready to go!
+6. 在瀏覽器中開啟 [http://localhost:3000](http://localhost:3000)，或您定義的 NEXT_PUBLIC_WEBAPP_URL。首次運行 Cal.com 時，設定精靈將初始化。定義您的第一個用戶，您就可以開始使用了！
 
-#### Updating Cal.com
+#### 更新 Cal.com
 
-1. Stop the Cal.com stack
+1. 停止 Cal.com 堆疊
 
    ```bash
    docker compose down
    ```
 
-2. Pull the latest changes
+2. 拉取最新變更
 
    ```bash
    docker compose pull
    ```
 
-3. Update env vars as necessary.
-4. Re-start the Cal.com stack
+3. 視需要更新環境變數。
+4. 重新啟動 Cal.com 堆疊
 
    ```bash
    docker compose up -d
@@ -716,59 +691,59 @@ Currently Vercel Pro Plan is required to be able to Deploy this application with
 
 [![Deploy on Elestio](https://elest.io/images/logos/deploy-to-elestio-btn.png)](https://elest.io/open-source/cal.com)
 
-<!-- ROADMAP -->
+<!-- 路線圖 -->
 
-## Roadmap
+## 路線圖
 
-<a href="https://cal.com/roadmap"><img src="https://user-images.githubusercontent.com/8019099/176388295-25081ca4-207e-4468-8079-37b195fa8e59.png" alt="Cal.com Roadmap" /></a>
+<a href="https://cal.com/roadmap"><img src="https://user-images.githubusercontent.com/8019099/176388295-25081ca4-207e-4468-8079-37b195fa8e59.png" alt="Cal.com 路線圖" /></a>
 
-See the [roadmap project](https://cal.com/roadmap) for a list of proposed features (and known issues). You can change the view to see planned tagged releases.
+請參閱 [路線圖專案](https://cal.com/roadmap) 以獲取建議功能列表 (以及已知問題)。您可以更改視圖以查看計劃的標記版本。
 
-<!-- LICENSE -->
+<!-- 授權 -->
 
-## License
+## 授權
 
-Cal.com, Inc. is a commercial open source company, which means some parts of this open source repository require a commercial license. The concept is called "Open Core" where the core technology (99%) is fully open source, licensed under [AGPLv3](https://opensource.org/license/agpl-v3) and the last 1% is covered under a commercial license (["/ee" Enterprise Edition](https://github.com/calcom/cal.com/tree/main/packages/features/ee)) which we believe is entirely relevant for larger organisations that require enterprise features. Enterprise features are built by the core engineering team of Cal.com, Inc. which is hired in full-time. Find their compensation on https://cal.com/open.
+Cal.com, Inc. 是一家商業開源公司，這意味著此開源儲存庫的某些部分需要商業授權。這個概念稱為 "Open Core"，其中核心技術 (99%) 完全開源，根據 [AGPLv3](https://opensource.org/license/agpl-v3) 授權，最後 1% 涵蓋在商業授權下 (["/ee" 企業版](https://github.com/calcom/cal.com/tree/main/packages/features/ee))，我們相信這對於需要企業功能的大型組織來說完全相關。企業功能由 Cal.com, Inc. 的核心工程團隊建立，他們是全職聘用的。您可以在 https://cal.com/open 上找到他們的薪酬。
 
 > [!NOTE]
-> Our philosophy is simple, all "Singleplayer APIs" are open-source under AGPLv3. All commercial "Multiplayer APIs" are under a commercial license.
+> 我們的理念很簡單，所有 "Singleplayer APIs" 都在 AGPLv3 下開源。所有商業 "Multiplayer APIs" 都在商業授權下。
 
 |                                   | AGPLv3 | EE  |
 | --------------------------------- | ------ | --- |
-| Self-host for commercial purposes | ✅     | ✅  |
-| Clone privately                   | ✅     | ✅  |
-| Fork publicly                     | ✅     | ✅  |
-| Requires CLA                      | ✅     | ✅  |
-|  Official Support                 | ❌     | ✅  |
-| Derivative work privately         | ❌     | ✅  |
-|  SSO                              | ❌     | ✅  |
-| Admin Panel                       | ❌     | ✅  |
-| Impersonation                     | ❌     | ✅  |
-| Managed Event Types               | ❌     | ✅  |
-| Organizations                     | ❌     | ✅  |
-| Payments                          | ❌     | ✅  |
-| Platform                          | ❌     | ✅  |
-| Teams                             | ❌     | ✅  |
-| Users                             | ❌     | ✅  |
-| Video                             | ❌     | ✅  |
-| Workflows                         | ❌     | ✅  |
+| 商業用途的自託管                 | ✅     | ✅  |
+| 私有複製                         | ✅     | ✅  |
+| 公開分支                         | ✅     | ✅  |
+| 需要 CLA                          | ✅     | ✅  |
+| 官方支援                          | ❌     | ✅  |
+| 私有衍生作品                     | ❌     | ✅  |
+| SSO                              | ❌     | ✅  |
+| 管理面板                         | ❌     | ✅  |
+| 模擬                             | ❌     | ✅  |
+| 受管理活動類型                   | ❌     | ✅  |
+| 組織                             | ❌     | ✅  |
+| 付款                             | ❌     | ✅  |
+| 平台                             | ❌     | ✅  |
+| 團隊                             | ❌     | ✅  |
+| 用戶                             | ❌     | ✅  |
+| 視訊                             | ❌     | ✅  |
+| 工作流程                         | ❌     | ✅  |
 
 > [!TIP]
-> We work closely with the community and always invite feedback about what should be open and what is fine to be commercial. This list is not set and stone and we have moved things from commercial to open in the past. Please open a [discussion](https://github.com/calcom/cal.com/discussions) if you feel like something is wrong.
+> 我們與社群密切合作，並總是歡迎關於什麼應該開源以及什麼可以商業化的回饋。這個列表並非一成不變，我們過去曾將某些東西從商業移到開源。如果您覺得有什麼不對勁，請開啟 [討論](https://github.com/calcom/cal.com/discussions)。
 
 ## Repo Activity
 
 <img width="100%" src="https://repobeats.axiom.co/api/embed/6bfca2f20f39738048b6e70ca205efde46352c3d.svg" />
 
-<!-- CONTRIBUTING -->
+<!-- 貢獻 -->
 
-## Contributing
+## 貢獻
 
-Please see our [contributing guide](/CONTRIBUTING.md).
+請參閱我們的 [貢獻指南](/CONTRIBUTING.md)。
 
-### Good First Issues
+### 好的首次問題
 
-We have a list of [help wanted](https://github.com/calcom/cal.com/issues?q=is:issue+is:open+label:%22%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8Fhelp+wanted%22) that contain small features and bugs which have a relatively limited scope. This is a great place to get started, gain experience, and get familiar with our contribution process.
+我們有一個 [需要幫助](https://github.com/calcom/cal.com/issues?q=is:issue+is:open+label:%22%F0%9F%99%8B%F0%9F%8F%BB%E2%80%8D%E2%99%82%EF%B8%8Fhelp+wanted%22) 的列表，其中包含範圍相對有限的小功能和錯誤。這是開始參與、獲得經驗並熟悉我們貢獻過程的好地方。
 
 <!-- BOUNTIES -->
 
@@ -970,11 +945,11 @@ An example of good readme is [atoms readme](https://github.com/calcom/cal.com/bl
 
 Distributed under the [AGPLv3 License](https://github.com/calcom/cal.com/blob/main/LICENSE). See `LICENSE` for more information.
 
-<!-- ACKNOWLEDGEMENTS -->
+<!-- 致謝 -->
 
-## Acknowledgements
+## 致謝
 
-Special thanks to these amazing projects which help power Cal.com:
+特別感謝這些令人驚嘆的專案，它們幫助為 Cal.com 提供動力：
 
 - [Vercel](https://vercel.com/?utm_source=calend-so&utm_campaign=oss)
 - [Next.js](https://nextjs.org/)
@@ -982,4 +957,4 @@ Special thanks to these amazing projects which help power Cal.com:
 - [Tailwind CSS](https://tailwindcss.com/)
 - [Prisma](https://prisma.io/)
 
-Cal.com is an [open startup](https://cal.com/open) and [Jitsu](https://github.com/jitsucom/jitsu) (an open-source Segment alternative) helps us to track most of the usage metrics.
+Cal.com 是一個 [開源創業公司](https://cal.com/open)，[Jitsu](https://github.com/jitsucom/jitsu) (一個開源的 Segment 替代方案) 幫助我們追蹤大部分使用指標。
