@@ -1,0 +1,30 @@
+<VirtualHost *:80>
+    ServerName cal.defintek.io
+    RewriteEngine On
+    RewriteCond %{HTTPS} off
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</VirtualHost>
+
+<VirtualHost *:443>
+    ServerName cal.defintek.io
+    
+    SSLEngine on
+    SSLCertificateFile /etc/letsencrypt/live/defintek.io/fullchain.pem
+    SSLCertificateKeyFile /etc/letsencrypt/live/defintek.io/privkey.pem
+    
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+    
+    ProxyPreserveHost On
+    ProxyRequests Off
+    
+    # 加入這些標頭確保 Cal.com 知道它在 HTTPS 後面
+    RequestHeader set X-Forwarded-Proto "https"
+    RequestHeader set X-Forwarded-Port "443"
+    RequestHeader set X-Forwarded-Host "cal.defintek.io"
+    
+    ProxyPass / http://172.21.0.4:3000/
+    ProxyPassReverse / http://172.21.0.4:3000/
+    
+    ErrorLog ${APACHE_LOG_DIR}/cal.defintek.io_error.log
+    CustomLog ${APACHE_LOG_DIR}/cal.defintek.io_access.log combined
+</VirtualHost>

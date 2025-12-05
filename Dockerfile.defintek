@@ -1,0 +1,27 @@
+# Use the official Cal.com image as base
+FROM calcom/cal.com:latest
+
+# Copy our modified source files
+COPY apps/web/app/api/logo/route.ts /calcom/apps/web/app/api/logo/route.ts
+COPY packages/features/ee/components/PoweredBy.tsx /calcom/packages/features/ee/components/PoweredBy.tsx
+COPY packages/ui/components/logo/Logo.tsx /calcom/packages/ui/components/logo/Logo.tsx
+COPY packages/emails/src/components/EmailBodyLogo.tsx /calcom/packages/emails/src/components/EmailBodyLogo.tsx
+COPY packages/lib/OgImages.tsx /calcom/packages/lib/OgImages.tsx
+COPY apps/web/public/service-worker.js /calcom/apps/web/public/service-worker.js
+
+# Copy the DeFintek logo files
+COPY defintek-logo.jpg /calcom/apps/web/public/logo.png
+COPY defintek-logo.svg /calcom/apps/web/public/cal-logo-word.svg
+COPY defintek-logo.svg /calcom/apps/web/public/cal-logo-word-black.svg
+COPY defintek-logo.svg /calcom/apps/web/public/cal-logo-word-dark.svg
+COPY defintek-logo.jpg /calcom/apps/web/public/emails/logo.png
+
+# Set port to 3055
+ENV PORT=3055
+
+# Expose the port
+EXPOSE 3055
+
+# Use the same entrypoint as the original image
+CMD ["yarn", "start"]
+

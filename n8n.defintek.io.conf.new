@@ -1,0 +1,36 @@
+<VirtualHost *:80>
+    ServerName n8n.defintek.io
+    RewriteEngine On
+    RewriteCond %{HTTPS} off
+    RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+</VirtualHost>
+
+<VirtualHost *:443>
+    ServerName n8n.defintek.io
+    
+    SSLEngine on
+    SSLCertificateFile /etc/letsencrypt/live/defintek.io/fullchain.pem
+    SSLCertificateKeyFile /etc/letsencrypt/live/defintek.io/privkey.pem
+    
+    Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+    
+    ProxyPreserveHost On
+    ProxyRequests Off
+    
+    # Add forwarded headers to ensure n8n knows it's behind HTTPS
+    RequestHeader set X-Forwarded-Proto "https"
+    RequestHeader set X-Forwarded-Port "443"
+    
+    # WebSocket support for n8n
+    RewriteEngine On
+    RewriteCond %{HTTP:Upgrade} =websocket [NC]
+    RewriteRule /(.*)           ws://172.17.0.2:5678/$1 [P,L]
+    RewriteCond %{HTTP:Upgrade} !=websocket [NC]
+    RewriteRule /(.*)           http://172.17.0.2:5678/$1 [P,L]
+
+    ProxyPass / http://172.17.0.2:5678/
+    ProxyPassReverse / http://172.17.0.2:5678/
+    
+    ErrorLog ${APACHE_LOG_DIR}/n8n.defintek.io_error.log
+    CustomLog ${APACHE_LOG_DIR}/n8n.defintek.io_access.log combined
+</VirtualHost>
