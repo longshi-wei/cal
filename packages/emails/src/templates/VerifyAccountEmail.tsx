@@ -46,11 +46,11 @@ export const VerifyAccountEmail = (
           <>
             {props.language("happy_scheduling")}, <br />
             <a
-              href={`mailto:${SUPPORT_MAIL_ADDRESS}`}
+              href="mailto:reyerchu@defintek.io"
               style={{ color: "#3E3E3E" }}
               target="_blank"
               rel="noreferrer">
-              <>{props.language("the_calcom_team", { companyName: SENDER_NAME })}</>
+              cal.defintek.io
             </a>
           </>
         </p>

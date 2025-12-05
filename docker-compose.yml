@@ -61,11 +61,12 @@ services:
       - NEXTAUTH_URL=https://cal.defintek.io
       - NEXT_PUBLIC_LICENSE_CONSENT=true
       - GOOGLE_LOGIN_ENABLED=true
-      - GOOGLE_API_CREDENTIALS={"web":{"client_id":"357127821414-nc3g5rha371buhigtmnu5feuchher9lo.apps.googleusercontent.com","project_id":"caldefintel","auth_uri":"https://accounts.google.com/o/oauth2/auth","token_uri":"https://oauth2.googleapis.com/token","auth_provider_x509_cert_url":"https://www.googleapis.com/oauth2/v1/certs","client_secret":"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","redirect_uris":["https://cal.defintek.io/api/auth/callback/google","https://cal.defintek.io/api/integrations/googlecalendar/callback"]}}
+      - GOOGLE_API_CREDENTIALS=${GOOGLE_API_CREDENTIALS}
       - ALLOWED_HOSTNAMES=["cal.defintek.io","localhost"]
       - IS_SELF_HOSTED=true
       - STRIPE_PRIVATE_KEY=sk_test_123
       - STRIPE_WEBHOOK_SECRET=whsec_123
+      - REDIS_URL=redis://cal-redis:6379
     depends_on:
       - database
     # Removed volume mount that was overriding /calcom directory
