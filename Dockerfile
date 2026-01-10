@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM node:20 AS builder
+FROM node:20 AS builder
 
 WORKDIR /calcom
 
@@ -48,15 +48,15 @@ RUN npx turbo prune --scope=@calcom/web --scope=@calcom/trpc --docker
 RUN yarn install
 # Build and make embed servable from web/public/embed folder
 RUN yarn workspace @calcom/trpc run build
-RUN yarn --cwd packages/embeds/embed-core workspace @calcom/embed-core run build
+# SKIP: RUN yarn --cwd packages/embeds/embed-core workspace @calcom/embed-core run build
 RUN yarn --cwd apps/web workspace @calcom/web run build
 RUN rm -rf node_modules/.cache .yarn/cache apps/web/.next/cache
 
 FROM node:20 AS builder-two
 
 WORKDIR /calcom
-ARG NEXT_PUBLIC_WEBAPP_URL=http://localhost:3000
-ARG NEXT_PUBLIC_WEBSITE_URL=http://localhost:3000
+ARG NEXT_PUBLIC_WEBAPP_URL=http://localhost:3055
+ARG NEXT_PUBLIC_WEBSITE_URL=http://localhost:3055
 
 ENV NODE_ENV=production
 
@@ -88,9 +88,9 @@ ENV NEXT_PUBLIC_WEBAPP_URL=$NEXT_PUBLIC_WEBAPP_URL \
     BUILT_NEXT_PUBLIC_WEBAPP_URL=$NEXT_PUBLIC_WEBAPP_URL
 
 ENV NODE_ENV=production
-EXPOSE 3000
+EXPOSE 3055
 
 HEALTHCHECK --interval=30s --timeout=30s --retries=5 \
-    CMD wget --spider http://localhost:3000 || exit 1
+    CMD wget --spider http://localhost:3055 || exit 1
 
 CMD ["/calcom/scripts/start.sh"]

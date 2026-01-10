@@ -958,3 +958,31 @@ Distributed under the [AGPLv3 License](https://github.com/calcom/cal.com/blob/ma
 - [Prisma](https://prisma.io/)
 
 Cal.com 是一個 [開源創業公司](https://cal.com/open)，[Jitsu](https://github.com/jitsucom/jitsu) (一個開源的 Segment 替代方案) 幫助我們追蹤大部分使用指標。
+
+## RWA Nexus 自訂更新 (2026-01-11)
+
+### 網域遷移
+- 從 `cal.defintek.io` 遷移至 `cal.rwa.nexus`
+- 伺服器從 192.168.1.114 遷移至 192.168.1.105
+
+### 品牌更新
+- 更新 Logo 和 Icon 為 RWA Nexus 品牌
+- 品牌檔案位於 `/branding/` 目錄
+
+### 法律頁面
+新增法律頁面（位於 `/legal/`）：
+- 隱私權政策：`/legal/privacy-policy.html`
+- 免責聲明：`/legal/disclaimer.html`
+- 使用條款：`/legal/terms-of-use.html`
+
+### UI 客製化
+透過 Nginx sub_filter 隱藏以下元素：
+- 側邊欄卡片
+- Cal.com 版權資訊
+- 路由表單、工作流程、洞察導航連結
+- 部分下拉選單項目（不在辦公室、加入社群等）
+
+### Docker 配置更新
+- `docker-compose.yml` - 更新環境變數和品牌掛載
+- `.env` - 更新網域相關設定
+- `nginx/nginx.conf` - 新增法律頁面路由和 CSS 注入

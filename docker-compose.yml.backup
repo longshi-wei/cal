@@ -1,0 +1,114 @@
+# Use postgres/example user/password credentials
+
+volumes:
+  database-data:
+  redis-data:
+  calcom_data:
+
+networks:
+  stack:
+    name: stack
+    external: false
+
+services:
+  database:
+    container_name: cal-database
+    image: postgres
+    restart: always
+    volumes:
+      - database-data:/var/lib/postgresql
+    environment:
+      - POSTGRES_USER=unicorn_user
+      - POSTGRES_PASSWORD=magical_password
+      - POSTGRES_DB=calendso
+    networks:
+      - stack
+
+  redis:
+    container_name: cal-redis
+    image: redis:latest
+    restart: always
+    volumes:
+      - redis-data:/data
+    networks:
+      - stack
+    ports:
+      - "${REDIS_PORT:-6380}:6379"
+
+  calcom:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        NEXT_PUBLIC_WEBAPP_URL: https://cal.defintek.io
+        NEXT_PUBLIC_WEBSITE_URL: https://cal.defintek.io
+    restart: always
+    networks:
+      - stack
+    ports:
+      - 3055:3055
+    env_file: .env
+    environment:
+      - PORT=3055
+      - DATABASE_URL=postgresql://unicorn_user:magical_password@database:5432/calendso
+      - NEXT_PUBLIC_WEBAPP_URL=https://cal.defintek.io
+      - BUILT_NEXT_PUBLIC_WEBAPP_URL=https://cal.defintek.io
+      - NEXTAUTH_URL=https://cal.defintek.io
+      - WEBAPP_URL=https://cal.defintek.io
+      - NEXT_PUBLIC_WEBSITE_URL=https://cal.defintek.io
+      - CALENDSO_ENCRYPTION_KEY=1a1f8138-0bfc-4f37-b4af-1e24fd145839
+      - NEXTAUTH_SECRET=pEMaD2IHYD1fGvG/G4fn4/563iJIr9yJ1JECKIDgM9M=
+      - NEXTAUTH_URL=https://cal.defintek.io
+      - NEXT_PUBLIC_LICENSE_CONSENT=true
+      - GOOGLE_LOGIN_ENABLED=true
+      - GOOGLE_API_CREDENTIALS=${GOOGLE_API_CREDENTIALS}
+      - ALLOWED_HOSTNAMES=["cal.defintek.io","localhost"]
+      - IS_SELF_HOSTED=true
+      - STRIPE_PRIVATE_KEY=sk_test_123
+      - STRIPE_WEBHOOK_SECRET=whsec_123
+      - REDIS_URL=redis://cal-redis:6379
+    depends_on:
+      - database
+    # Removed volume mount that was overriding /calcom directory
+    # volumes:
+    #   - calcom_data:/calcom
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:3000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+
+  # calcom-api: Commented out for simpler initial setup
+  # calcom-api:
+  #   container_name: calcom-api
+  #   build:
+  #     context: .
+  #     dockerfile: apps/api/v2/Dockerfile
+  #   restart: always
+  #   networks:
+  #     - stack
+  #   ports:
+  #     - "${API_PORT:-80}:${API_PORT:-80}"
+  #   depends_on:
+  #     - database
+  #     - redis
+
+  # Optional use of Prisma Studio. Commented out because official image doesn't support amd64.
+  # studio:
+  #   image: calcom.docker.scarf.sh/calcom/cal.com
+  #   restart: always
+  #   networks:
+  #     - stack
+  #   ports:
+  #     - 5555:5555
+  #   env_file: .env
+  #   environment:
+  #     - DATABASE_URL=postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@${DATABASE_HOST}/${POSTGRES_DB}
+  #     - DATABASE_DIRECT_URL=${DATABASE_URL}
+  #   depends_on:
+  #     - database
+  #   command:
+  #     - npx
+  #     - prisma
+  #     - studio
+# END SECTION: Optional use of Prisma Studio.

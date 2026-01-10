@@ -23,9 +23,28 @@ import { buildLegacyRequest } from "@lib/buildLegacyCtx";
 
 const log = logger.getSubLogger({ prefix: ["[api/logo]"] });
 
-// DeFintek logo SVG
+// DeFintek logo URL - hosted on defintek.io
+const DEFINTEK_LOGO_URL = "https://defintek.io/wp-content/uploads/2023/07/cropped-deFintek-logo-only-192x192.png";
+const DEFINTEK_LOGO_ORIGINAL = "https://defintek.io/wp-content/uploads/2023/07/cropped-deFintek-logo-only.png";
+
+// DeFintek logo SVG with cube icon
 const DEFINTEK_LOGO_SVG = `<svg width="200" height="50" viewBox="0 0 200 50" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <text x="10" y="35" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#292929">DeFintek</text>
+  <defs>
+    <linearGradient id="cubeGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F5A623;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#D4850A;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cubeGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FFD93D;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#F5A623;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <!-- Cube icon -->
+  <polygon points="25,5 45,15 45,35 25,45 5,35 5,15" fill="url(#cubeGrad1)"/>
+  <polygon points="25,5 45,15 25,25 5,15" fill="url(#cubeGrad2)"/>
+  <line x1="25" y1="25" x2="25" y2="45" stroke="#D4850A" stroke-width="1"/>
+  <!-- Text -->
+  <text x="55" y="32" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#292929">DeFintek</text>
 </svg>`;
 
 function removePort(url: string) {
@@ -70,41 +89,41 @@ const logoDefinitions: Record<LogoType, LogoTypeDefinition> = {
     source: "appLogo",
   },
   icon: {
-    fallback: IS_SELF_HOSTED ? DEFINTEK_LOGO_SVG : `${WEBAPP_URL}${LOGO_ICON}`,
+    fallback: IS_SELF_HOSTED ? DEFINTEK_LOGO_URL : `${WEBAPP_URL}${LOGO_ICON}`,
     source: "appIconLogo",
   },
   "favicon-16": {
-    fallback: IS_SELF_HOSTED ? DEFINTEK_LOGO_SVG : `${WEBAPP_URL}${FAVICON_16}`,
+    fallback: IS_SELF_HOSTED ? "https://defintek.io/wp-content/uploads/2023/07/cropped-deFintek-logo-only-32x32.png" : `${WEBAPP_URL}${FAVICON_16}`,
     w: 16,
     h: 16,
     source: "appIconLogo",
   },
   "favicon-32": {
-    fallback: IS_SELF_HOSTED ? DEFINTEK_LOGO_SVG : `${WEBAPP_URL}${FAVICON_32}`,
+    fallback: IS_SELF_HOSTED ? "https://defintek.io/wp-content/uploads/2023/07/cropped-deFintek-logo-only-32x32.png" : `${WEBAPP_URL}${FAVICON_32}`,
     w: 32,
     h: 32,
     source: "appIconLogo",
   },
   "apple-touch-icon": {
-    fallback: IS_SELF_HOSTED ? DEFINTEK_LOGO_SVG : `${WEBAPP_URL}${APPLE_TOUCH_ICON}`,
+    fallback: IS_SELF_HOSTED ? "https://defintek.io/wp-content/uploads/2023/07/cropped-deFintek-logo-only-180x180.png" : `${WEBAPP_URL}${APPLE_TOUCH_ICON}`,
     w: 180,
     h: 180,
     source: "appLogo",
   },
   mstile: {
-    fallback: IS_SELF_HOSTED ? DEFINTEK_LOGO_SVG : `${WEBAPP_URL}${MSTILE_ICON}`,
+    fallback: IS_SELF_HOSTED ? DEFINTEK_LOGO_URL : `${WEBAPP_URL}${MSTILE_ICON}`,
     w: 150,
     h: 150,
     source: "appLogo",
   },
   "android-chrome-192": {
-    fallback: IS_SELF_HOSTED ? DEFINTEK_LOGO_SVG : `${WEBAPP_URL}${ANDROID_CHROME_ICON_192}`,
+    fallback: IS_SELF_HOSTED ? DEFINTEK_LOGO_URL : `${WEBAPP_URL}${ANDROID_CHROME_ICON_192}`,
     w: 192,
     h: 192,
     source: "appLogo",
   },
   "android-chrome-256": {
-    fallback: IS_SELF_HOSTED ? DEFINTEK_LOGO_SVG : `${WEBAPP_URL}${ANDROID_CHROME_ICON_256}`,
+    fallback: IS_SELF_HOSTED ? DEFINTEK_LOGO_ORIGINAL : `${WEBAPP_URL}${ANDROID_CHROME_ICON_256}`,
     w: 256,
     h: 256,
     source: "appLogo",
