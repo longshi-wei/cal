@@ -44,6 +44,7 @@ services:
       - ./branding/logo.svg:/usr/share/nginx/html/logo.svg:ro
       - ./branding/icon.svg:/usr/share/nginx/html/icon.svg:ro
       - ./branding/icon-only.png:/usr/share/nginx/html/icon-only.png:ro
+      - ./branding/translate.js:/usr/share/nginx/html/translate.js:ro
       - ./legal:/usr/share/nginx/html/legal:ro
     depends_on:
       - calcom
