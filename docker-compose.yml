@@ -45,6 +45,7 @@ services:
       - ./branding/icon.svg:/usr/share/nginx/html/icon.svg:ro
       - ./branding/icon-only.png:/usr/share/nginx/html/icon-only.png:ro
       - ./branding/translate.js:/usr/share/nginx/html/translate.js:ro
+      - ./nginx/index.html:/usr/share/nginx/html/index.html:ro
       - ./legal:/usr/share/nginx/html/legal:ro
     depends_on:
       - calcom
@@ -69,10 +70,14 @@ services:
       - ./branding/logo-32.png:/calcom/apps/web/public/favicon-32x32.png:ro
       - ./branding/logo-32.png:/calcom/apps/web/public/favicon-16x16.png:ro
       - ./apps/web/public/site.webmanifest:/calcom/apps/web/public/site.webmanifest:ro
+      - ./scripts/replace-placeholder.sh:/calcom/scripts/replace-placeholder.sh
+      - ./scripts/start.sh:/calcom/scripts/start.sh
+    command: ["sh", "/calcom/scripts/start.sh"]
     env_file: .env
     environment:
       - DATABASE_URL=postgresql://unicorn_user:magical_password@database:5432/calendso
       - DATABASE_DIRECT_URL=postgresql://unicorn_user:magical_password@database:5432/calendso
+      - DATABASE_HOST=database
       - REDIS_URL=redis://redis:6379
       - NEXTAUTH_URL=https://cal.rwa.nexus
       - NEXTAUTH_SECRET=pEMaD2IHYD1fGvG/G4fn4/563iJIr9yJ1JECKIDgM9M=
@@ -94,10 +99,15 @@ services:
       - DEPLOYMENT_KEY=3QySuDk1IXlPW0up9ZgEoMUZOUqPqMJzI/R5H8n5nkA=
       - CAL_SIGNATURE_TOKEN=3QySuDk1IXlPW0up9ZgEoMUZOUqPqMJzI/R5H8n5nkA=
       # DeFintek Branding
-      - NEXT_PUBLIC_APP_NAME=DeFintek
-      - NEXT_PUBLIC_COMPANY_NAME=DeFintek.io
+      - NEXT_PUBLIC_APP_NAME=RWA Nexus Cal
+      - NEXT_PUBLIC_COMPANY_NAME=RWA Nexus
       - NEXT_PUBLIC_SUPPORT_MAIL_ADDRESS=support@defintek.io
       - NEXT_PUBLIC_SENDER_ID=DeFintek
+    healthcheck:
+      test: ["CMD-SHELL", "wget --spider http://localhost:3055 || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
     depends_on:
       - database
       - redis
