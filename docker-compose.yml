@@ -47,6 +47,9 @@ services:
       - ./branding/translate.js:/usr/share/nginx/html/translate.js:ro
       - ./nginx/index.html:/usr/share/nginx/html/index.html:ro
       - ./legal:/usr/share/nginx/html/legal:ro
+      - ./branding/favicon.ico:/usr/share/nginx/html/favicon.ico:ro
+      - ./branding/rwa-nexus-logo.png:/usr/share/nginx/html/rwa-nexus-logo.png:ro
+      - ./branding/rwa-nexus-full-logo.svg:/usr/share/nginx/html/rwa-nexus-full-logo.svg:ro
     depends_on:
       - calcom
 
@@ -56,6 +59,7 @@ services:
     networks:
       - stack
     expose:
+      - "3000"
       - "3055"
     volumes:
       # Override Cal.com logos with DeFintek branding
@@ -69,6 +73,7 @@ services:
       - ./branding/logo-180.png:/calcom/apps/web/public/apple-touch-icon.png:ro
       - ./branding/logo-32.png:/calcom/apps/web/public/favicon-32x32.png:ro
       - ./branding/logo-32.png:/calcom/apps/web/public/favicon-16x16.png:ro
+      - ./branding/favicon.ico:/calcom/apps/web/public/favicon.ico:ro
       - ./apps/web/public/site.webmanifest:/calcom/apps/web/public/site.webmanifest:ro
       - ./scripts/replace-placeholder.sh:/calcom/scripts/replace-placeholder.sh
       - ./scripts/start.sh:/calcom/scripts/start.sh
@@ -92,6 +97,7 @@ services:
       - CALCOM_SERVICE_ACCOUNT_ENCRYPTION_KEY=1a1f8138-0bfc-4f37-b4af-1e24fd145839
       - IS_SELF_HOSTED=true
       - CALCOM_ENV=production
+      - PORT=3055
       - NEXT_PUBLIC_LICENSE_CONSENT=agree
       - LICENSE=agree
       - NEXT_PUBLIC_IS_E2E=false

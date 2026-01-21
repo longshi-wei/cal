@@ -1,7 +1,7 @@
 {
-    "name": "DeFintek",
-    "short_name": "DeFintek",
-    "description": "Web3 線上課程預約系統",
+    "name": "RWA Nexus Cal",
+    "short_name": "RWA Nexus Cal",
+    "description": "會議預約平台",
     "icons": [
         {
             "src": "/api/logo?type=android-chrome-192",
